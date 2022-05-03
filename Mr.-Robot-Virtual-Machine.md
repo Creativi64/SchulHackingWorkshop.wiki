@@ -7,7 +7,11 @@ Mr. Robot -> 10.10.1.3
 
 ## Ports scannen
 
-`nmap 10.10.1.3`
+`nmap 10.10.1.3` 
+  
+Sollten Http(80) und Https(443) ports offen sein
 
-Sollten Http und Https ports offen sein
+Urls checken
+
+`nmap 10.10.1.3 --script=http-enum`
 
