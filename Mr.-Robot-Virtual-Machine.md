@@ -166,3 +166,8 @@ https://md5hashing.netabcdefghijklmnopqrstuvwxyz/hash/md5/c3fcd3d76192e4007dfb49
 
 su BENUTZERNAME
 
+https://www.exploit-db.com/exploits/44299
+https://www.youtube.com/watch?v=jHJd-5NvWlQ&ab_channel=VitalyNikolenko
+https://github.com/mzet-/linux-exploit-suggester
+
+
