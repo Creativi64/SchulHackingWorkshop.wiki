@@ -170,4 +170,6 @@ https://www.exploit-db.com/exploits/44299
 https://www.youtube.com/watch?v=jHJd-5NvWlQ&ab_channel=VitalyNikolenko
 https://github.com/mzet-/linux-exploit-suggester
 
-
+dirty pipe exploit?
+https://dirtypipe.cm4all.com/
+https://haxx.in/files/dirtypipez.c
