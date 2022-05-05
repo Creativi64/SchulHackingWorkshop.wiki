@@ -134,3 +134,11 @@ Anmelde test ergibt das man sich anmelden kann
 Zweiter User, ohne mehr rechte
 
 remote Shell implementation?
+
+https://pentestmonkey.net/tools/web-shells/php-reverse-shell
+https://stackoverflow.com/questions/48940362/how-to-upload-totally-custom-php-web-files-into-wordpress
+https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
+
+https://github.com/lukechilds/reverse-shell
+
+shell_exec('ls -lart');
