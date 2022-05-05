@@ -135,6 +135,10 @@ Zweiter User, ohne mehr rechte
 
 remote Shell implementation?
 
+costom php plugin mit remote shell uploaden
+
+ `nc -v -n -l -p 1234`
+
 https://pentestmonkey.net/tools/web-shells/php-reverse-shell
 
 https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
