@@ -133,3 +133,4 @@ Anmelde test ergibt das man sich anmelden kann
 
 Zweiter User, ohne mehr rechte
 
+remote Shell implementation?
