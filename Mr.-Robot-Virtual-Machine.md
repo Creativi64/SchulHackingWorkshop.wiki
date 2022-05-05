@@ -82,6 +82,51 @@ Nmap done: 1 IP address (1 host up) scanned in 98.58 seconds
 Befehl
 `nikto -host  10.10.1.3`
 
+```
+- Nikto v2.1.6
+---------------------------------------------------------------------------
++ Target IP:          10.10.1.3
++ Target Hostname:    10.10.1.3
++ Target Port:        80
++ Start Time:         2022-05-05 04:08:36 (GMT-4)
+---------------------------------------------------------------------------
++ Server: Apache
++ The X-XSS-Protection header is not defined. This header can hint to the user agent to protect against some forms of XSS
++ The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type
++ Retrieved x-powered-by header: PHP/5.5.29
++ No CGI Directories found (use '-C all' to force check all possible dirs)
++ Uncommon header 'tcn' found, with contents: list
++ Apache mod_negotiation is enabled with MultiViews, which allows attackers to easily brute force file names. See http://www.wisec.it/sectou.php?id=4698ebdc59d15. The following alternatives for 'index' were found: index.html, index.php
++ OSVDB-3092: /admin/: This might be interesting...
++ OSVDB-3092: /readme: This might be interesting...
++ Uncommon header 'link' found, with contents: <http://10.10.1.3/?p=23>; rel=shortlink
++ /wp-links-opml.php: This WordPress script reveals the installed version.
++ OSVDB-3092: /license.txt: License file found may identify site software.
++ /admin/index.html: Admin login page/section found.
++ Cookie wordpress_test_cookie created without the httponly flag
++ /wp-login/: Admin login page/section found.
++ /wordpress: A Wordpress installation was found.
++ /wp-admin/wp-login.php: Wordpress login found
++ /wordpresswp-admin/wp-login.php: Wordpress login found
++ /blog/wp-login.php: Wordpress login found
++ /wp-login.php: Wordpress login found
++ /wordpresswp-login.php: Wordpress login found
++ 7889 requests: 0 error(s) and 19 item(s) reported on remote host
++ End Time:           2022-05-05 04:11:30 (GMT-4) (174 seconds)
+---------------------------------------------------------------------------
++ 1 host(s) tested
+```
 
+* 10.10.1.3/license.txt
+> sus\
+> Am ende ZWxsaW90OkVSMjgtMDY1Mgo= \
+> Padding verrät Base64 Codierung \
+
+`echo ZWxsaW90OkVSMjgtMDY1Mgo= | base64 -d`
+
+> elliot:ER28-0652
+Username passwort?
+
+Anmelde test ergibt das man sich anmelden kann
 
 
