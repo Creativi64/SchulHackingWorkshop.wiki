@@ -151,9 +151,13 @@ shell_exec('ls -lart');
 
 ## in der Shell
 
+in /home/robot/key-2-of-3.txt
+>der 2te key aber ohne zugriff
+
+in /home/robot/password.raw-md5
+
 md5 hash gefunden
-> c3fcd3d76192e4007dfb496cca67e13b \
- 
+> robot:c3fcd3d76192e4007dfb496cca67e13b \
 > löst sich auf zu abcdefghijklmnopqrstuvwxyz
 https://md5hashing.netabcdefghijklmnopqrstuvwxyz/hash/md5/c3fcd3d76192e4007dfb496cca67e13b
 
