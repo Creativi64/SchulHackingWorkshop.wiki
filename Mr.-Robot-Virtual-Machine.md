@@ -136,7 +136,9 @@ Zweiter User, ohne mehr rechte
 remote Shell implementation?
 
 https://pentestmonkey.net/tools/web-shells/php-reverse-shell
+
 https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
+
 https://stackoverflow.com/questions/48940362/how-to-upload-totally-custom-php-web-files-into-wordpress
 
 https://github.com/lukechilds/reverse-shell
