@@ -148,3 +148,12 @@ https://stackoverflow.com/questions/48940362/how-to-upload-totally-custom-php-we
 https://github.com/lukechilds/reverse-shell
 
 shell_exec('ls -lart');
+
+## in der Shell
+
+md5 hash gefunden
+> c3fcd3d76192e4007dfb496cca67e13b \
+ 
+> löst sich auf zu abcdefghijklmnopqrstuvwxyz
+https://md5hashing.netabcdefghijklmnopqrstuvwxyz/hash/md5/c3fcd3d76192e4007dfb496cca67e13b
+
