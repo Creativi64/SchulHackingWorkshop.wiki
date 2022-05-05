@@ -129,4 +129,7 @@ Username passwort?
 
 Anmelde test ergibt das man sich anmelden kann
 
+## In Wordpress
+
+Zweiter User, ohne mehr rechte
 
