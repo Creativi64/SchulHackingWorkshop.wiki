@@ -627,5 +627,7 @@ g++ -Wall -pedantic -O2 -std=c++11 -pthread -o cow2 cow2.c -lutil
 
 ./cow2 -s
 
+root pw nun >dirtyCowFun<
+
 
 
