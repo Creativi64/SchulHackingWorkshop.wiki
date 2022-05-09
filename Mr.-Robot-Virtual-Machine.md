@@ -345,5 +345,9 @@ in /home/robot/key-2-of-3.txt
 >key: 822c73956184f694993bede3eb39f959
 
 echo -e "abcdefghijklmnopqrstuvwxyz" | sudo -S -u robot -n dc   
+
 echo abcdefghijklmnopqrstuvwxyz | sudo -S -u robot -n dc
+
 echo abcdefghijklmnopqrstuvwxyz | sudo -S dc robot
+
+/opt/bitnami/apps/wordpress/htdocs/wp-content/plugins/shell/test.php
