@@ -629,5 +629,8 @@ g++ -Wall -pedantic -O2 -std=c++11 -pthread -o cow2 cow2.c -lutil
 
 root pw nun >dirtyCowFun<
 
+# im Root
 
+> im Root verzeichnis liegt der dritte Key
+`04787ddef27c3dee1ee161b21670b4e4`
 
