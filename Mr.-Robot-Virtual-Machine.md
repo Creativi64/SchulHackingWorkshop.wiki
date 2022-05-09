@@ -351,3 +351,10 @@ echo abcdefghijklmnopqrstuvwxyz | sudo -S -u robot -n dc
 echo abcdefghijklmnopqrstuvwxyz | sudo -S dc robot
 
 /opt/bitnami/apps/wordpress/htdocs/wp-content/plugins/shell/test.php
+
+root:x:0:0:root:/root:/bin/bash
+
+root:x:0:0:root:/root:/bin/bash
+
+
+
