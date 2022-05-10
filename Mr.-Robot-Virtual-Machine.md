@@ -1,4 +1,4 @@
-### Mr. Robot Virtual Machine
+# Mr. Robot Virtual Machine
 
 ## Nach ip Geräten im netz suchen
 `netdiscover -r 10.10.1.0/24` 
@@ -135,10 +135,20 @@ Zweiter User, ohne mehr rechte
 
 remote Shell implementation?
 
-costom php plugin mit remote shell uploaden
+https://pentestmonkey.net/tools/web-shells/php-reverse-shell
 
+https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
+
+```php
+
+```
+
+muss in einem ordner gespeichert werden und dieser muss als .zip als plugin geupladed werden
+ 
+mit diesem Befehl nach der shell Lauschen
  `nc -v -n -l -p 1234`
-für bessere Shell
+
+für bessere Shell oder skript auf bash modifizieren
 `uname -a; w; id; /bin/bash -i
 `
 
