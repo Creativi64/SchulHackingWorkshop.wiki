@@ -361,13 +361,15 @@ ytt sehll bekommen
 in /home/robot/key-2-of-3.txt
 >der 2te key jetzt mit zugriff\
 >key: 822c73956184f694993bede3eb39f959
- 
+
+Root Explot via dirtycow 
 
 https://github.com/dirtycow/dirtycow.github.io/wiki/PoCs#table-of-pocs
 
 https://github.com/gbonacini/CVE-2016-5195
 
 https://www.exploit-db.com/exploits/40847
+
 ```c++
 printf "%s\n" $'
 // EDB-Note: Compile:   g++ -Wall -pedantic -O2 -std=c++11 -pthread -o cow2 cow2.c -lutil
@@ -651,7 +653,9 @@ dirtyCowFun\n
 # im Root
 
 > Direkt im Root verzeichnis (`/root/key-3-of-3.txt`) liegt der dritte Key
+
 `04787ddef27c3dee1ee161b21670b4e4`
 
 Verzeichnis des Hochgeladenen Skriptes
+
 `/opt/bitnami/apps/wordpress/htdocs/wp-content/plugins/shell/test.php`
